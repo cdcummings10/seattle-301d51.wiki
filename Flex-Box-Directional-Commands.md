@@ -14,16 +14,16 @@ This command will align items horizontally.
 ## align-items
 This command aligns items vertically.
 ### Values:
-flex-start: items are aligned to the top of the flex-box
-flex-end: items are aligned to the bottom of the flex-box
-center: items are aligned to the center of the flex-box
-baseline: items are displayed at the baseline of the flex-box
-stretch: items are stretched to fit the flex-box
+* flex-start: items are aligned to the top of the flex-box
+* flex-end: items are aligned to the bottom of the flex-box
+* center: items are aligned to the center of the flex-box
+* baseline: items are displayed at the baseline of the flex-box
+* stretch: items are stretched to fit the flex-box
 
 ## flex-direction
 This command defines the direction that items are placed in the flex-box
 ### Values:
-row: items are placed left to right
-row-reverse: items are placed right to left
-column: items are placed top to bottom
-column-reverse: items are placed bottom to top
+* row: items are placed left to right
+* row-reverse: items are placed right to left
+* column: items are placed top to bottom
+* column-reverse: items are placed bottom to top
