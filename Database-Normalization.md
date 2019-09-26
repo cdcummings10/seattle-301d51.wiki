@@ -1,0 +1,12 @@
+# Database Normalization
+
+Database normalization is a process used to organize a database into tables and columns. The goal is to limit one table to one specific purpose in order to reduce duplicate data in the database. 
+
+## Common Forms of Database Normalization
+There are three common forms of database normalization: 1st, 2nd, and 3rd normal form. They are also abbreviated as 1NF, 2NF, and 3NF.
+## First Normal Form
+The information is stored in a relational table with each column containing atomic values. There are no repeating groups of columns.
+## Second Normal Form 
+The table is in first normal form and all the columns depend on the table’s primary key.
+## Third Normal Form 
+The table is in second normal form and all of its columns are not transitively dependent on the primary key
